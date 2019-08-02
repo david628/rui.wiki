@@ -1,5 +1,5 @@
 Welcome to the rui wiki!
-### 前端学习计划:
+### 前端新员工学习计划:
 
 1.  Javascript
     
